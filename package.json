@@ -1,0 +1,58 @@
+{
+    "name": "supabase-theme",
+    "version": "1.0.0",
+    "displayName": "Supabase Theme",
+    "description": "The non Official Supabase Theme for Visual Studio Code",
+    "publisher": "enbonnet",
+    "license": "MIT",
+    "scripts": {
+        "build": "node ./scripts/build.js",
+        "lint": "node ./scripts/lint.js",
+        "package": "vsce package -o ./bin/supabase.vsix",
+        "vscode:prepublish": "npm run build",
+        "vsce:publish": "vsce publish"
+    },
+    "maintainers": [
+        "Ender Bonnet"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/enBonnet/supabase-theme-vscode.git"
+    },
+    "bugs": {
+        "url": "https://github.com/enBonnet/supabase-theme-vscode/issues"
+    },
+    "engines": {
+        "vscode": "^1.13.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "keywords": [
+        "supabase",
+        "dark",
+        "theme",
+        "color-theme"
+    ],
+    "icon": "images/icon.png",
+    "contributes": {
+        "themes": [
+            {
+                "label": "Supabase Theme",
+                "uiTheme": "vs-dark",
+                "path": "./theme/supabase.json"
+            },
+            {
+                "label": "Supabase Theme Soft",
+                "uiTheme": "vs-dark",
+                "path": "./theme/supabase-soft.json"
+            }
+        ]
+    },
+    "devDependencies": {
+        "js-yaml": "^4.1.1",
+        "prettier": "^3.0.0",
+        "tinycolor2": "^1.6.0",
+        "vsce": "^2.15.0"
+    }
+}
