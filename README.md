@@ -117,7 +117,7 @@ pnpm run package
 
 ## Inspiration
 
-This theme is based on the [Dracula Theme](https://draculatheme.com/) schema, with colors adapted from the Supabase brand palette featuring tropical/beach aesthetics.
+This theme is based on the [Dracula Theme](https://draculatheme.com/) schema, with colors adapted from the Supabase brand palette featuring a green and black color palette.
 
 ## License
 

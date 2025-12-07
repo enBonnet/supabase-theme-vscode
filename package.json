@@ -1,6 +1,6 @@
 {
     "name": "supabase-theme",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "displayName": "Supabase Theme",
     "description": "The non Official Supabase Theme for Visual Studio Code",
     "publisher": "enbonnet",
