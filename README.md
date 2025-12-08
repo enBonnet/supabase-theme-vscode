@@ -1,9 +1,9 @@
 <div align="center">
 <h1>Supabase Theme for Visual Studio Code</h1>
 
-[![Version](https://vsmarketplacebadge.com/version-short/enbonnet.supabase-theme.svg?color=3ECF8E&style=for-the-badge&label=VS%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
-[![Open VSX Version](https://img.shields.io/open-vsx/v/enBonnet/supabase-theme?color=9B8AE0&label=Open%20VSX&style=for-the-badge)](https://open-vsx.org/extension/enBonnet/supabase-theme)
-[![Downloads](https://vsmarketplacebadge.com/downloads/enbonnet.supabase-theme.svg?color=33B074&style=for-the-badge&label=Downloads)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
+[![Version](https://img.shields.io/github/package-json/v/enBonnet/supabase-theme-vscode?color=3ECF8E&style=for-the-badge&label=VS%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
+[![Open VSX Version](https://img.shields.io/static/v1?label=Open%20VSX&message=Download&color=9B8AE0&style=for-the-badge&logo=open-vsx)](https://open-vsx.org/extension/enBonnet/supabase-theme)
+[![Downloads](https://img.shields.io/visual-studio-marketplace/d/enbonnet.supabase-theme?color=33B074&style=for-the-badge&label=Downloads)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
 
 <img src="./images/icon.png" alt="Supabase Theme for Visual Studio Code" width="200">
 </div>
@@ -88,7 +88,7 @@ This theme uses a tropical-inspired color palette derived from the Supabase bran
 ## 🚀 Installation
 
 ### VS Code Marketplace
-[![VS Code Marketplace](https://vsmarketplacebadge.com/version-short/enbonnet.supabase-theme.svg?style=for-the-badge&label=VS%20Code%20Marketplace&color=3ECF8E)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/enbonnet.supabase-theme?style=for-the-badge&label=VS%20Code%20Marketplace&color=3ECF8E)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
 
 ### Open VSX Registry
 [![Open VSX Registry](https://img.shields.io/open-vsx/v/enBonnet/supabase-theme?style=for-the-badge&label=Open%20VSX%20Registry&color=9B8AE0)](https://open-vsx.org/extension/enBonnet/supabase-theme)
