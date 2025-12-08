@@ -1,30 +1,50 @@
-# Supabase Theme for Visual Studio Code
-
 <div align="center">
-<img src="./images/icon.png" alt="Supabase Theme for Visual Studio Code" width="200">
+<h1>Supabase Theme for Visual Studio Code</h1>
 
-[![Version](https://vsmarketplacebadge.com/version-short/enbonnet.supabase-theme.svg?color=3ECF8E&style=for-the-badge&label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
-[![Installs](https://vsmarketplacebadge.com/installs/enbonnet.supabase-theme.svg?color=33B074&style=for-the-badge)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
+[![Version](https://vsmarketplacebadge.com/version-short/enbonnet.supabase-theme.svg?color=3ECF8E&style=for-the-badge&label=VS%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
 [![Open VSX Version](https://img.shields.io/open-vsx/v/enBonnet/supabase-theme?color=9B8AE0&label=Open%20VSX&style=for-the-badge)](https://open-vsx.org/extension/enBonnet/supabase-theme)
+[![Downloads](https://vsmarketplacebadge.com/downloads/enbonnet.supabase-theme.svg?color=33B074&style=for-the-badge&label=Downloads)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
+
+<img src="./images/icon.png" alt="Supabase Theme for Visual Studio Code" width="200">
 </div>
+
+## 📋 Table of Contents
+
+- [✨ Features](#-features)
+- [🎨 Preview](#-preview)
+- [🚀 Installation](#-installation)
+- [🎛️ Using the Theme](#-using-the-theme)
+- [🎨 Color Palette](#-color-palette)
+- [🛠️ Development](#-development)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [💖 Credits](#-credits)
+
+## ✨ Features
+
+- 🎨 Beautiful dark theme inspired by Supabase's brand colors
+- 👀 Optimized for long coding sessions
+- 🖥️ Supports all major programming languages
+- 🎯 Perfect for Supabase developers
+- 🌙 Two variants: Standard and Soft
 
 ## Description
 
 This is the non-official Supabase Theme for Visual Studio Code, inspired by the [Supabase](https://supabase.com/) brand colors.
 
-## Preview
+## 🎨 Preview
 
-### Base
+### Base Theme
 <div align="center">
-<img src="./images/screenshots/base.png" alt="Supabase Theme for Visual Studio Code" width="600">
+<img src="./images/screenshots/base.png" alt="Supabase Theme Base" width="600">
 </div>
 
-### Soft
+### Soft Variant
 <div align="center">
-<img src="./images/screenshots/soft.png" alt="Supabase Theme for Visual Studio Code" width="600">
+<img src="./images/screenshots/soft.png" alt="Supabase Theme Soft" width="600">
 </div>
 
-## Color Palette
+## 🎨 Color Palette
 
 This theme uses a tropical-inspired color palette derived from the Supabase brand with deep forest/emerald aesthetics:
 
@@ -65,36 +85,43 @@ This theme uses a tropical-inspired color palette derived from the Supabase bran
 | 6/14 | Cyan | `#3ECF8E` | `#5EDAD0` |
 | 7/15 | White | `#F0F5F1` | `#FFFFFF` |
 
-## 🌟 Get it now
-
-- **[Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)**
-- **[Open VSX Registry](https://open-vsx.org/extension/enBonnet/supabase-theme)**
-
 ## 🚀 Installation
 
 ### VS Code Marketplace
+[![VS Code Marketplace](https://vsmarketplacebadge.com/version-short/enbonnet.supabase-theme.svg?style=for-the-badge&label=VS%20Code%20Marketplace&color=3ECF8E)](https://marketplace.visualstudio.com/items?itemName=enbonnet.supabase-theme)
 
-1. Open **Extensions** in VS Code (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-2. Search for `Supabase Theme`
-3. Click **Install**
-4. Open command palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
-5. Search for `Color Theme` and select **Supabase Theme** or **Supabase Theme Soft**
+### Open VSX Registry
+[![Open VSX Registry](https://img.shields.io/open-vsx/v/enBonnet/supabase-theme?style=for-the-badge&label=Open%20VSX%20Registry&color=9B8AE0)](https://open-vsx.org/extension/enBonnet/supabase-theme)
 
-### Alternative Installation Methods
+## 🎨 Using the Theme
 
-#### Quick Install (VSIX)
-1. Download the latest `.vsix` from [Releases](https://github.com/enBonnet/supabase-theme-vscode/releases)
-2. Run: `code --install-extension supabase-theme-x.x.x.vsix`
+1. Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`)
+2. Type "Preferences: Color Theme" and press Enter
+3. Search for "Supabase Theme"
+4. Select either "Supabase Theme" or "Supabase Theme (Soft)" from the list
 
-#### Open VSX (VSCodium/OpenVSCode)
-1. Open Extensions view
-2. Search for `Supabase Theme`
-3. Click **Install**
+### Recommended Settings
+
+For the best experience, add these to your `settings.json`:
+
+```json
+{
+  "workbench.colorTheme": "TanStack Theme",
+  "editor.fontFamily": "'Victor Mono', Monaco, Menlo, 'Courier New', monospace",
+  "editor.fontSize": 16,
+  "editor.lineHeight": 1.5,
+  "editor.fontWeight": "600",
+  "editor.wordWrap": "on",
+}
+```
+
+- [Victor Mono](https://rubjo.github.io/victor-mono/)
+
 
 ## 🎨 Theme Variants
 
 - **Supabase Theme** - Vibrant, high-contrast version with the full Supabase color experience
-- **Supabase Theme Soft** - Muted, desaturated version for reduced eye strain during long coding sessions
+- **Supabase Theme (Soft)** - Muted, desaturated version for reduced eye strain during long coding sessions
 
 ## 🛠 Development
 
@@ -131,19 +158,31 @@ pnpm run package
     └── icon.png          # Extension icon
 ```
 
-## 💡 Inspiration
+## 🤝 Contributing
 
-This theme is based on the [Dracula Theme](https://draculatheme.com/) schema, with colors adapted from the Supabase brand palette featuring a green and black color palette.
+Contributions are welcome! If you find any issues or have suggestions for improvements, please feel free to:
+
+1. Open an [issue](https://github.com/enbonnet/supabase-theme-vscode/issues)
+2. Submit a pull request
+3. Share your feedback
+
+## 📬 Stay Updated
+
+For updates, star this repository and follow me on [GitHub](https://github.com/enbonnet).
+
+## 💖 Credits
+
+- Inspired by the beautiful Supabase brand colors and design
+- Special thanks to the VS Code community for their amazing theming support
+- This theme is based on the [Dracula Theme](https://draculatheme.com/) schema, with colors adapted from the Supabase brand palette featuring tropical/beach aesthetics.
+- Thanks to all contributors who help improve this theme
 
 ## 📄 License
 
-[MIT License](LICENSE)
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
 <div align="center">
-Made with 💚 by <a href="https://github.com/enBonnet">Ender Bonnet</a>
-
-[![GitHub Stars](https://img.shields.io/github/stars/enBonnet/supabase-theme-vscode?style=social)](https://github.com/enBonnet/supabase-theme-vscode/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/enBonnet/supabase-theme-vscode?style=social)](https://github.com/enBonnet/supabase-theme-vscode/network/members)
+Made with 💚 by <a href="https://enbonnet.com">Ender Bonnet</a>
 </div>
