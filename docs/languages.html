@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Language Scoping | Supabase Theme</title>
+  <meta name="description" content="Explicit TextMate scoping rules for 30+ languages in the Supabase VS Code theme.">
+  <meta property="og:title" content="Language Scoping | Supabase Theme">
+  <meta property="og:description" content="Explicit TextMate scoping rules for 30+ languages in the Supabase VS Code theme.">
+  <meta property="og:image" content="images/screenshots/base.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <style>
+    .page-header {
+      text-align: center;
+      padding: 120px 2rem 40px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .page-header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--cyan), var(--purple));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.75rem;
+    }
+
+    .page-header p {
+      color: var(--fg-muted);
+      font-size: 1.1rem;
+      font-weight: 300;
+    }
+
+    .search-container {
+      max-width: 600px;
+      margin: 0 auto 3rem;
+      padding: 0 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 0.875rem 1.25rem;
+      background: rgba(20, 44, 34, 0.6);
+      border: 1px solid rgba(62, 207, 142, 0.25);
+      border-radius: 14px;
+      color: var(--fg);
+      font-family: 'Outfit', system-ui, sans-serif;
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .search-input::placeholder {
+      color: var(--fg-muted);
+      opacity: 0.6;
+    }
+
+    .search-input:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(62, 207, 142, 0.15);
+    }
+
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1.25rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem 80px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .lang-card {
+      background: rgba(20, 44, 34, 0.5);
+      border: 1px solid rgba(62, 207, 142, 0.1);
+      border-radius: 14px;
+      padding: 1.5rem;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .lang-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(62, 207, 142, 0.35);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .lang-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--fg);
+      margin-bottom: 0.875rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .lang-name .lang-icon {
+      font-size: 1.3rem;
+    }
+
+    .scope-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.375rem;
+    }
+
+    .scope-badge {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      background: rgba(155, 138, 224, 0.15);
+      color: var(--purple);
+      border-radius: 6px;
+      font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', monospace;
+      font-size: 0.75rem;
+      line-height: 1.5;
+      word-break: break-all;
+    }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      color: var(--fg-muted);
+      font-weight: 300;
+      font-size: 1.1rem;
+      padding: 3rem 1rem;
+      grid-column: 1 / -1;
+    }
+
+    .empty-state.visible {
+      display: block;
+    }
+
+    @media (max-width: 768px) {
+      .page-header {
+        padding: 100px 1rem 30px;
+      }
+
+      .page-header h1 {
+        font-size: 1.8rem;
+      }
+
+      .lang-grid {
+        grid-template-columns: 1fr;
+        padding: 0 1rem 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="header-logo">
+      <img src="images/icon.png" alt="Supabase Theme logo">
+      Supabase Theme
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="languages.html" class="nav-highlight">Language Fixes</a>
+      <a href="https://github.com/enbonnet/supabase-theme-vscode" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <div class="page-header">
+    <h1>Language Scoping Fixes</h1>
+    <p>Explicit TextMate scoping rules for precise semantic highlighting</p>
+  </div>
+
+  <div class="search-container">
+    <input type="text" class="search-input" id="searchInput" placeholder="Search languages...">
+  </div>
+
+  <div class="lang-grid" id="langGrid">
+    <div class="empty-state" id="emptyState">No languages match your search.</div>
+  </div>
+
+  <footer>
+    Crafted with 💚 by <a href="https://enbonnet.com">Ender Bonnet</a>. Licensed under <a href="https://github.com/enBonnet/supabase-theme-vscode/blob/main/LICENSE">MIT</a>.
+  </footer>
+
+  <script>
+    var languages = [
+      { name: 'C', scopes: ['storage.type.c'] },
+      { name: 'C#', scopes: ['keyword.type.cs', 'storage.type.cs', 'punctuation.definition.tag.cs'] },
+      { name: 'CoffeeScript', scopes: ['meta.variable.assignment.destructured.object.coffee'] },
+      { name: 'CSS / SCSS', scopes: ['meta.attribute-selector.scss', 'meta.selector', 'entity.other.attribute-name.parent-selector', 'keyword.operator.other.powershell'] },
+      { name: 'Go', scopes: ['source.go storage.type'] },
+      { name: 'GraphQL', scopes: ['meta.selectionset.graphql', 'entity.name.fragment.graphql', 'variable.fragment.graphql', 'punctuation.colon.graphql'] },
+      { name: 'Groovy', scopes: ['source.groovy storage.type', 'storage.type.groovy', 'keyword.operator.navigation.groovy'] },
+      { name: 'Haskell', scopes: ['storage.type.haskell', 'constant.language.empty-list.haskell', 'meta.preprocessor.haskell'] },
+      { name: 'Java', scopes: ['meta.method-call.java', 'storage.type.java', 'storage.type.generic.java', 'keyword.operator.dereference.java'] },
+      { name: 'JavaScript', scopes: ['variable.other.constant.js', 'punctuation.section.embedded.begin.jsx', 'punctuation.section.embedded.end.jsx'] },
+      { name: 'Lua', scopes: ['support.function.any-method.lua'] },
+      { name: 'Makefile', scopes: ['entity.name.function.target.makefile', 'meta.scope.prerequisites.makefile', 'punctuation.definition.variable.makefile'] },
+      { name: 'Markdown', scopes: ['markup.heading.markdown', 'markup.quote.markdown', 'meta.paragraph.markdown', 'beginning.punctuation.definition.list.markdown', 'fenced_code.block.language', 'meta.separator.markdown'] },
+      { name: 'Objective-C', scopes: ['meta.implementation storage.type.objc', 'meta.interface-or-protocol storage.type.objc', 'storage.type.objc', 'meta.protocol-list.objc', 'meta.return-type.objc'] },
+      { name: 'OCaml', scopes: ['storage.type.ocaml'] },
+      { name: 'Perl', scopes: ['constant.other.key.perl'] },
+      { name: 'PHP', scopes: ['meta.function-call.php', 'punctuation.terminator.expression.php', 'meta.function.arguments variable.other.php', 'storage.type.php'] },
+      { name: 'PowerShell', scopes: ['keyword.operator.other.powershell', 'keyword.other.statement-separator.powershell', 'source.powershell entity.other.attribute-name'] },
+      { name: 'Python', scopes: ['string.quoted.docstring.multi.python'] },
+      { name: 'reStructuredText', scopes: ['punctuation.definition.link.restructuredtext', 'markup.raw.restructuredtext', 'meta.link.reference.def.restructuredtext', 'punctuation.definition.directive.restructuredtext', 'entity.name.directive.restructuredtext'] },
+      { name: 'Ruby', scopes: ['constant.other.symbol.hashkey.ruby', 'variable.other.readwrite.instance.ruby', 'punctuation.definition.constant.ruby'] },
+      { name: 'Rust', scopes: ['storage.class.std.rust', 'storage.type.core.rust'] },
+      { name: 'Shell', scopes: ['meta.scope.for-loop.shell', 'source.shell variable.other'] },
+      { name: 'Swift', scopes: ['keyword.expressions-and-types.swift', 'keyword.primitive-datatypes.swift', 'storage.type.attribute.swift', 'punctuation.function.swift'] },
+      { name: 'TOML', scopes: ['meta.group.toml', 'meta.group.double.toml', 'entity.name.section.toml', 'variable.other.key.toml'] },
+      { name: 'TypeScript / TSX', scopes: ['variable.other.constant.ts', 'variable.other.constant.tsx', 'punctuation.section.embedded.begin.tsx', 'punctuation.section.embedded.end.tsx'] },
+      { name: 'YAML', scopes: ['entity.name.tag.yaml', 'punctuation.definition.block.scalar.folded.yaml', 'punctuation.definition.block.scalar.literal.yaml', 'punctuation.definition.block.sequence.item.yaml', 'punctuation.separator.key-value.mapping.yaml', 'variable.other.alias.yaml'] }
+    ];
+
+    function renderCards(filterText) {
+      var grid = document.getElementById('langGrid');
+      var emptyState = document.getElementById('emptyState');
+      var cards = grid.querySelectorAll('.lang-card');
+
+      cards.forEach(function(card) { card.remove(); });
+
+      var searchTerm = (filterText || '').toLowerCase();
+      var visibleCount = 0;
+
+      languages.forEach(function(lang) {
+        if (searchTerm && lang.name.toLowerCase().indexOf(searchTerm) === -1) {
+          return;
+        }
+        visibleCount++;
+
+        var card = document.createElement('div');
+        card.className = 'lang-card';
+
+        var nameEl = document.createElement('div');
+        nameEl.className = 'lang-name';
+        nameEl.textContent = lang.name;
+        card.appendChild(nameEl);
+
+        var scopeList = document.createElement('div');
+        scopeList.className = 'scope-list';
+
+        lang.scopes.forEach(function(scope) {
+          var badge = document.createElement('span');
+          badge.className = 'scope-badge';
+          badge.textContent = scope;
+          scopeList.appendChild(badge);
+        });
+
+        card.appendChild(scopeList);
+        grid.appendChild(card);
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.add('visible');
+      } else {
+        emptyState.classList.remove('visible');
+      }
+    }
+
+    var searchInput = document.getElementById('searchInput');
+    searchInput.addEventListener('input', function() {
+      renderCards(this.value);
+    });
+
+    renderCards('');
+  </script>
+</body>
+</html>
